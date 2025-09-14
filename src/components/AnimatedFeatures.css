@@ -1,0 +1,24 @@
+.lookbook-slider .slider-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 20px;
+}
+.lookbook-slider .slide {
+  min-width: 300px;
+  flex: 0 0 auto;
+  scroll-snap-align: center;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+.lookbook-slider .slide:hover {
+  transform: scale(1.05);
+}
+.lookbook-slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
